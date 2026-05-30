@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FixFit — India's First On-Demand Clothing Emergency Service</title>
+  <meta name="description" content="A torn seam before your wedding. A broken zip before your interview. FixFit sends a trained female style executive to HSR Layout, Bengaluru. Fixed and delivered back within 2 hours.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://fixfit.in/favicon.png">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Custom cursor elements for premium micro-interactions -->
+  <div class="custom-cursor" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" aria-hidden="true"></div>
+  <!-- ══════════════════════════════════
+    NAVBAR
+  ══════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#" class="nav-logo" aria-label="FixFit Home">
+      <img src="https://fixfit.in/images/logo.png" alt="FixFit Logo" onerror="this.src='https://placehold.co/120x40/F97316/ffffff?text=FixFit'">
+    </a>
+    
+    <div class="nav-links">
+      <a href="#moment">The Story</a>
+      <a href="#estimator">Fix Estimator</a>
+      <a href="#how">How it Works</a>
+      <a href="#trust">Why Trust Us</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    
+    <div class="nav-right">
+      <a href="https://wa.me/917019318325?text=Hi%20FixFit!%20I%20have%20a%20clothing%20emergency." 
+         class="btn btn-wa nav-phone-btn" 
+         target="_blank" 
+         id="nav-whatsapp-cta">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="margin-right: 4px; vertical-align: middle;">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        WhatsApp Us
+      </a>
+      <div class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+  <!-- ══════════════════════════════════
+    HERO SECTION
+  ══════════════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-background-glows">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+    </div>
+    
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge-pill" aria-label="Location Status">
+          <span class="hero-badge-dot" aria-hidden="true"></span>
+          Now live in HSR Layout, Bengaluru
+        </div>
+        
+        <h1 class="hero-title">
+          Your clothing emergency,<br>
+          <em>solved in 2 hours.</em>
+        </h1>
+        
+        <p class="hero-subtitle">
+          A torn seam before a wedding. A broken zip before an interview. 
+          <strong>FixFit sends a verified female executive to your door</strong>, 
+          takes your garment to our tailors, and delivers it back.
+        </p>
+        
+        <div class="hero-ctas">
+          <a href="#estimator" class="btn btn-primary" id="hero-estimate-cta">Estimate Your Fix</a>
+          <a href="https://wa.me/917019318325?text=Hi%20FixFit!%20I%20have%20a%20clothing%20emergency." 
+             class="btn btn-wa-brand" 
+             target="_blank" 
+             id="hero-whatsapp-cta">
+            Book via WhatsApp
+          </a>
+        </div>
+        
+        <div class="hero-trust-bar">
+          <div class="avatar-stack" aria-hidden="true">
+            <span style="background: var(--primary);">M</span>
+            <span style="background: var(--dark-muted);">A</span>
+            <span style="background: var(--primary-hover);">K</span>
+            <span style="background: #10B981;">+</span>
+          </div>
+          <div class="trust-text">
+            <strong>100+ local women surveyed</strong><br>
+            85% had clothing emergencies before major events
+          </div>
+        </div>
+      </div>
+      
+      <div class="hero-visual">
+        <div class="hero-main-card">
+          <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&h=750&q=80&fit=crop" 
+               alt="Elegant woman wearing traditional Indian dress" 
+               loading="eager">
+        </div>
+        
+        <!-- Floating active indicators -->
+        <div class="floating-widget widget-top" aria-hidden="true">
+          <div class="widget-icon">⚡</div>
+          <div class="widget-info">
+            <span class="widget-title">Priya is on duty</span>
+            <span class="widget-value">HSR Layout Sectors 2-6</span>
+          </div>
+        </div>
+        
+        <div class="floating-widget widget-bottom" aria-hidden="true">
+          <div class="widget-icon">⏱️</div>
+          <div class="widget-info">
+            <span class="widget-title">Average Pickup Time</span>
+            <span class="widget-value">12 minutes</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════════
+    THE MOMENT (STORY & STATS)
+  ══════════════════════════════════ -->
+  <section class="moment" id="moment" aria-labelledby="moment-heading">
+    <div class="container moment-inner">
+      <div class="moment-narrative">
+        <span class="eyebrow" id="moment-heading">The Moment We Built For</span>
+        <h2 class="moment-story-title">
+          It's 10:00 AM. Your event is at noon. Your favorite salwar's zip is <em>broken.</em>
+        </h2>
+        <p class="moment-story-text">
+          The nearest tailor is 20 minutes away, there is a line, and you are out of time. 
+          This happens to millions of Indian women every day. 
+          Not because fixing clothing is hard, but because there has been no fast, trusted, and safe way to handle it at your doorstep.
+          <br><br>
+          <strong>FixFit fills that gap.</strong> A trusted female Style Executive comes to your door, gets the garment fixed by our partner tailors under supervision, and delivers it back. No travel, no sketchiness. Just one WhatsApp message.
+        </p>
+      </div>
+      
+      <div class="moment-stats-grid" role="list">
+        <div class="stat-card" role="listitem">
+          <div class="stat-number">85%</div>
+          <div class="stat-desc">of surveyed women faced a wardrobe failure right before an important occasion.</div>
+        </div>
+        <div class="stat-card" role="listitem">
+          <div class="stat-number">53%</div>
+          <div class="stat-desc">have 3–5 items sitting unused in closets due to minor fitting issues.</div>
+        </div>
+        <div class="stat-card" role="listitem">
+          <div class="stat-number">100%</div>
+          <div class="stat-desc">of women surveyed said they would immediately use an on-demand fix service.</div>
+        </div>
+        <div class="stat-card" role="listitem">
+          <div class="stat-number">4.9★</div>
+          <div class="stat-desc">average rating across HSR Layout during our pilot test.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════════
+    INTERACTIVE ESTIMATOR
+  ══════════════════════════════════ -->
+  <section class="estimator" id="estimator" aria-labelledby="estimator-heading">
+    <div class="container">
+      <div class="estimator-header">
+        <span class="eyebrow" id="estimator-heading">Fix Estimator</span>
+        <h2>Calculate your fix in <em>two clicks</em></h2>
+        <p>Select your garment and select the issue to get an instant cost and time estimate. Confirm online to request your Style Executive.</p>
+      </div>
+      
+      <div class="estimator-grid">
+        <div class="estimator-panel">
+          
+          <!-- Step 1: Select Garment -->
+          <div class="estimator-step">
+            <div class="step-header">
+              <span class="step-num">01</span>
+              <span class="step-title">Select Garment Type</span>
+            </div>
+            
+            <div class="garment-row" role="radiogroup" aria-label="Select garment type">
+              <div class="garment-card active" data-garment="blouse" role="radio" aria-checked="true" tabindex="0">
+                <span class="garment-icon" aria-hidden="true">👚</span>
+                <span class="garment-name">Blouse</span>
+              </div>
+              <div class="garment-card" data-garment="saree" role="radio" aria-checked="false" tabindex="-1">
+                <span class="garment-icon" aria-hidden="true">🥻</span>
+                <span class="garment-name">Saree</span>
+              </div>
+              <div class="garment-card" data-garment="salwar" role="radio" aria-checked="false" tabindex="-1">
+                <span class="garment-icon" aria-hidden="true">💃</span>
+                <span class="garment-name">Salwar / Kurta</span>
+              </div>
+              <div class="garment-card" data-garment="trousers" role="radio" aria-checked="false" tabindex="-1">
+                <span class="garment-icon" aria-hidden="true">👖</span>
+                <span class="garment-name">Trouser / Skirt</span>
+              </div>
+              <div class="garment-card" data-garment="other" role="radio" aria-checked="false" tabindex="-1">
+                <span class="garment-icon" aria-hidden="true">🧵</span>
+                <span class="garment-name">Other Item</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Step 2: Select Issue -->
+          <div class="estimator-step" style="margin-bottom: 0;">
+            <div class="step-header">
+              <span class="step-num">02</span>
+              <span class="step-title">What needs fixing?</span>
+            </div>
+            
+            <div class="issue-list" role="radiogroup" aria-label="Select problem type">
+              <button class="issue-btn" data-issue="zip" role="radio" aria-checked="false">Broken Zip</button>
+              <button class="issue-btn" data-issue="seam" role="radio" aria-checked="false">Torn Seam</button>
+              <button class="issue-btn" data-issue="hem" role="radio" aria-checked="false">Fallen Hem / Stitch</button>
+              <button class="issue-btn active" data-issue="fitting" role="radio" aria-checked="true">Alteration / Fitting</button>
+              <button class="issue-btn" data-issue="hook" role="radio" aria-checked="false">Hook / Button Issue</button>
+            </div>
+          </div>
+          
+        </div>
+        
+        <!-- Interactive Estimator Result Panel -->
+        <div class="estimator-result-container">
+          <div class="result-card">
+            <div class="result-header">
+              <span class="result-heading">Your Custom Fix</span>
+              <h4 class="result-selection">
+                <span id="selected-garment">Blouse</span> 
+                <em><span id="selected-issue">alteration / fitting</span></em>
+              </h4>
+            </div>
+            
+            <div class="result-metrics">
+              <div class="metric-box">
+                <span class="metric-label">Estimated Price</span>
+                <span class="metric-value" id="estimate-price">₹599</span>
+                <span class="result-tier-badge tier-sched" id="estimate-tier">📅 ScheduleFix</span>
+              </div>
+              
+              <div class="metric-box">
+                <span class="metric-label">Turnaround Time</span>
+                <span class="metric-value small" id="estimate-time">Same day</span>
+              </div>
+            </div>
+            
+            <div class="result-features">
+              <span class="res-feature" id="estimate-desc">Full tailored blouse fitting to your size.</span>
+              <span class="res-feature">Verified female executive collects at door</span>
+              <span class="res-feature">10-point checklist inspection before delivery</span>
+            </div>
+            
+            <a href="#" class="btn btn-wa result-cta" id="estimate-cta" target="_blank">
+              Send details to WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════════
+    HOW IT WORKS (TIMELINE & LIVE CHAT)
+  ══════════════════════════════════ -->
+  <section class="how" id="how" aria-labelledby="how-heading">
+    <div class="container how-inner">
+      <div class="stepper-container">
+        <span class="eyebrow" id="how-heading">How it works</span>
+        <h2 style="margin-bottom: 40px;">From message to <em>fixed garment</em></h2>
+        
+        <div class="stepper" role="list">
+          <div class="step-item active" data-step="1" role="listitem">
+            <span class="step-indicator" aria-hidden="true">01</span>
+            <div class="step-item-title">
+              Send us a photo 
+              <span class="step-duration">2 Mins</span>
+            </div>
+            <p class="step-item-desc">
+              WhatsApp us a photo of the problem and your HSR Layout location. No apps to download, no registrations, no forms.
+            </p>
+          </div>
+          
+          <div class="step-item" data-step="2" role="listitem">
+            <span class="step-indicator" aria-hidden="true">02</span>
+            <div class="step-item-title">
+              Get an instant quote 
+              <span class="step-duration">Instant</span>
+            </div>
+            <p class="step-item-desc">
+              We diagnose the fix, confirm your transparent price, assign your Style Executive, and schedule the pickup — all via chat.
+            </p>
+          </div>
+          
+          <div class="step-item" data-step="3" role="listitem">
+            <span class="step-indicator" aria-hidden="true">03</span>
+            <div class="step-item-title">
+              Priya arrives for pickup 
+              <span class="step-duration">at your door</span>
+            </div>
+            <p class="step-item-desc">
+              Your verified, background-checked female Style Executive arrives. She shows her photo ID card and takes reference photos before handling.
+            </p>
+          </div>
+          
+          <div class="step-item" data-step="4" role="listitem">
+            <span class="step-indicator" aria-hidden="true">04</span>
+            <div class="step-item-title">
+              Tailor fix & quality checks 
+              <span class="step-duration">supervised</span>
+            </div>
+            <p class="step-item-desc">
+              Priya brings it to our partner tailor shop, supervises the fix, and runs it through a 10-point checklist before accepting it back.
+            </p>
+          </div>
+          
+          <div class="step-item" data-step="5" role="listitem">
+            <span class="step-indicator" aria-hidden="true">05</span>
+            <div class="step-item-title">
+              Inspect & pay on delivery 
+              <span class="step-duration">2-3 hours</span>
+            </div>
+            <p class="step-item-desc">
+              Priya delivers the garment back. You inspect it. Once you are 100% happy, pay securely via UPI or cash.
+            </p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Interactive WhatsApp Chat Simulation Mockup -->
+      <div class="phone-simulator-container" aria-label="Interactive WhatsApp simulation">
+        <div class="phone-mockup">
+          <div class="phone-screen">
+            <div class="phone-header">
+              <div class="phone-avatar" aria-hidden="true">FF</div>
+              <div class="phone-user-info">
+                <span class="phone-username">FixFit Assistant</span>
+                <span class="phone-status-text">
+                  <span class="phone-status-dot" aria-hidden="true"></span>
+                  Active now
+                </span>
+              </div>
+              <div style="margin-left: auto; font-family: var(--font-mono); font-size: 11px; color: rgba(255, 255, 255, 0.4);" id="wa-clock-display">—</div>
+            </div>
+            
+            <div class="chat-thread" aria-live="polite">
+              <!-- Chat bubbles are dynamically rendered via app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════════
+    WHY TRUST US (EXECUTIVE SPOTLIGHT & CHECKLIST)
+  ══════════════════════════════════ -->
+  <section class="trust" id="trust" aria-labelledby="trust-heading">
+    <div class="container trust-inner">
+      <div class="trust-badge-container">
+        <span class="eyebrow" id="trust-heading">Why trust us</span>
+        <h2 style="margin-bottom: 30px;">A woman you know.<br>Not a stranger you hope.</h2>
+        
+        <!-- Style Executive ID Card Badge -->
+        <div class="trust-badge-card" aria-label="Executive Profile Badge">
+          <div class="exec-header">
+            <div class="exec-photo">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=120&h=120&q=80&fit=crop" 
+                   alt="Priya Sharma - Style Executive">
+            </div>
+            <div class="exec-details">
+              <span class="exec-name">Priya Sharma</span>
+              <span class="exec-title">Style Executive · Sectors 2–6, HSR Layout</span>
+              <div class="exec-active-tag">
+                <span class="exec-active-dot" aria-hidden="true"></span>
+                On duty in your zone today
+              </div>
+            </div>
+          </div>
+          
+          <div class="exec-meta-pill">
+            ID: FX-BLR-001 <span class="exec-meta-dot" aria-hidden="true"></span> Background Verified <span class="exec-meta-dot" aria-hidden="true"></span> Fashion Graduate
+          </div>
+          
+          <div class="exec-stats">
+            <div class="exec-stat-box">
+              <div class="exec-stat-num">4.9★</div>
+              <div class="exec-stat-label">Rating</div>
+            </div>
+            <div class="exec-stat-box">
+              <div class="exec-stat-num">47</div>
+              <div class="exec-stat-label">Orders</div>
+            </div>
+            <div class="exec-stat-box">
+              <div class="exec-stat-num">100%</div>
+              <div class="exec-stat-label">On Time</div>
+            </div>
+          </div>
+        </div>
+        
+        <!-- Trust Guarantee Banner -->
+        <div class="guarantee-banner">
+          <div class="guarantee-icon" aria-hidden="true">🛡️</div>
+          <div>
+            <h4 class="guarantee-title">The FixFit Guarantee</h4>
+            <p class="guarantee-desc">If the fix is not to your satisfaction, we redo it free of cost. If the fabric is damaged, we cover the replacement cost. No arguments, no hassle.</p>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Trust Checklist Details -->
+      <div class="trust-checklist" role="list">
+        <div class="checklist-item" role="listitem">
+          <div class="checklist-icon" aria-hidden="true">🪪</div>
+          <div class="checklist-body">
+            <h4 class="checklist-title">Sleek Digital Verification</h4>
+            <p class="checklist-desc">Every Style Executive carries a physical and digital photo ID with a unique code. You verify her name and ID on WhatsApp before you open the door.</p>
+          </div>
+        </div>
+        
+        <div class="checklist-item" role="listitem">
+          <div class="checklist-icon" aria-hidden="true">📸</div>
+          <div class="checklist-body">
+            <h4 class="checklist-title">Garment Protection Photos</h4>
+            <p class="checklist-desc">We take high-resolution front and back photos of your garment at pickup. This records the exact initial condition of your fabric, ensuring 100% protection.</p>
+          </div>
+        </div>
+        
+        <div class="checklist-item" role="listitem">
+          <div class="checklist-icon" aria-hidden="true">🎓</div>
+          <div class="checklist-body">
+            <h4 class="checklist-title">Fashion Graduate Executives</h4>
+            <p class="checklist-desc">Our executives have fashion or textile design backgrounds. They understand fits, fabrics, and construction, supervising the tailors to ensure correct sewing.</p>
+          </div>
+        </div>
+        
+        <div class="checklist-item" role="listitem">
+          <div class="checklist-icon" aria-hidden="true">🔒</div>
+          <div class="checklist-body">
+            <h4 class="checklist-title">Rigorous Background Checks</h4>
+            <p class="checklist-desc">Every executive is police-verified and completes a 3-week field training period with 5+ supervised practice runs before their first live dispatch.</p>
+          </div>
+        </div>
+        
+        <div class="checklist-item" role="listitem">
+          <div class="checklist-icon" aria-hidden="true">📞</div>
+          <div class="checklist-body">
+            <h4 class="checklist-title">Direct Founder Connection</h4>
+            <p class="checklist-desc">No support tickets. If you are unhappy with the quality of your fix, Arbaz (the founder) is directly reachable on his cell phone and calls you back within an hour.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════════
+    FAQ SECTION
+  ══════════════════════════════════ -->
+  <section class="faq" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="faq-header">
+        <span class="eyebrow" id="faq-title">Questions</span>
+        <h2>Frequently Asked <em>Questions</em></h2>
+        <p>Everything you want to know before you trust us with your wardrobe emergencies.</p>
+      </div>
+      
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3 class="faq-question" role="button" aria-expanded="false" tabindex="0">
+            Why would I trust a stranger with my mother's saree?
+            <span class="faq-trigger" aria-hidden="true">+</span>
+          </h3>
+          <div class="faq-answer" role="region">
+            You don't have to trust a stranger. You trust a named, verified, ID-carrying Style Executive who your founder has personally trained and background-checked. You see her ID before she touches anything. Your garment is photographed in its exact condition before it leaves your door. If anything goes wrong, you get a call from Arbaz — the founder — within one hour. That is the system.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <h3 class="faq-question" role="button" aria-expanded="false" tabindex="0">
+            What if the fix comes back wrong?
+            <span class="faq-trigger" aria-hidden="true">+</span>
+          </h3>
+          <div class="faq-answer" role="region">
+            We redo it. At no charge. No questions asked. No arguments. This is the FixFit guarantee and it is non-negotiable. Our Style Executive inspects every fix against a 10-point quality checklist before she leaves the tailor — precisely so you never receive something wrong. But if it does happen, we own it completely.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <h3 class="faq-question" role="button" aria-expanded="false" tabindex="0">
+            Is it really a female executive who comes? Always?
+            <span class="faq-trigger" aria-hidden="true">+</span>
+          </h3>
+          <div class="faq-answer" role="region">
+            Always. This is not optional and it is not a marketing line. Every FixFit Style Executive is a woman. We built the service this way from Day 1 because we understand the discomfort of letting a stranger — especially a male stranger — into your home with a precious garment. The executive is the face of FixFit. She is trained, professional, and trusted.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <h3 class="faq-question" role="button" aria-expanded="false" tabindex="0">
+            What areas do you cover? Do you come to my building?
+            <span class="faq-trigger" aria-hidden="true">+</span>
+          </h3>
+          <div class="faq-answer" role="region">
+            We currently cover all 7 sectors of HSR Layout, Bengaluru. Yes — we come to your building, your apartment, your front door. You do not need to come to us or travel anywhere. If you are outside our zone, we will put you on the waitlist and notify you the moment we expand. Koramangala and Indiranagar are next.
+          </div>
+        </div>
+        
+        <div class="faq-item">
+          <h3 class="faq-question" role="button" aria-expanded="false" tabindex="0">
+            How do I pay? Is it safe to pay cash to the executive?
+            <span class="faq-trigger" aria-hidden="true">+</span>
+          </h3>
+          <div class="faq-answer" role="region">
+            Payment is on delivery — only after you have inspected the fix and confirmed you are happy. You can pay via UPI directly to FixFit's UPI ID, or cash. We strongly prefer UPI as it creates a clear record. The executive does not handle or keep your payment — it goes directly to FixFit. Your incentive to her is paid by us from our margin, not from your pocket separately.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ══════════════════════════════════
+    CTA SECTION
+  ══════════════════════════════════ -->
+  <section class="cta" aria-labelledby="cta-heading">
+    <div class="cta-inner">
+      <h2 class="cta-title" id="cta-heading">Your garments deserve to be <em>worn.</em></h2>
+      <p class="cta-desc">Don't let a split seam, a broken zipper, or a loose neckline keep your best clothes tucked away in the back of the closet. Send us a message now.</p>
+      
+      <a href="https://wa.me/917019318325?text=Hi%20FixFit!%20I%20have%20a%20clothing%20emergency." 
+         class="btn btn-wa cta-btn" 
+         target="_blank">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="margin-right: 6px; vertical-align: middle;">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        Message Us on WhatsApp
+      </a>
+      <p class="cta-note">No downloads required. No registration barriers. Free to message.</p>
+    </div>
+  </section>
+  <!-- ══════════════════════════════════
+    FOOTER
+  ══════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">Fix<span>Fit</span></div>
+        <p class="footer-desc">India's first on-demand clothing emergency service. At your door in HSR Layout in under 2 hours. Handled by trusted female executives.</p>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Service Tiers</h4>
+        <div class="footer-links">
+          <a href="#estimator">SpotFix (30 min)</a>
+          <a href="#estimator">QuickFix (2-3 hours)</a>
+          <a href="#estimator">ScheduleFix (Same day)</a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Company</h4>
+        <div class="footer-links">
+          <a href="#moment">Our Story</a>
+          <a href="#trust">Executives</a>
+          <a href="mailto:arbaz@fixfit.in">Contact Arbaz</a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Trust & Legal</h4>
+        <div class="footer-links">
+          <a href="#trust">Safety Program</a>
+          <a href="#">Guarantee</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <div>&copy; 2026 FixFit. All rights reserved. HSR Layout, Bengaluru, India.</div>
+      <div class="footer-love">Made with <span>♥</span> for women in Bengaluru</div>
+    </div>
+  </footer>
+  <!-- JS Logic -->
+  <script src="./app.js"></script>
+</body>
+</html>
